@@ -1,4 +1,1 @@
-Welcome to the socket-rocket wiki!
-
-# Objective
-Socket Rocket (Srocket) is a free, open-source communication solution written in Java, so it can run anywhere Oracle sees fit 
+You found the **socket-rocket** wiki! Congrats. Here is a repository (heh) of all the technical information about this project that will hopefully be able to treat the symptoms of my chronic inability to properly comment code.
